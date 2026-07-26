@@ -1666,14 +1666,21 @@ body.light-mode .tech-stack span{
 
 /* Contact Form */
 
-body.light-mode .contact-form input,
+/* body.light-mode .contact-form input,
 body.light-mode .contact-form textarea{
 
     background:#FFFFFF;
+    color:#111827;
+    border:1px solid #D1D5DB;
+
+} */
+ 
+
+body.light-mode .contact-form input::placeholder,
+body.light-mode .contact-form textarea::placeholder{
 
     color:#111827;
-
-    border:1px solid #D1D5DB;
+    opacity:.6;
 
 }
 
@@ -2146,3 +2153,98 @@ TABLET & MOBILE HERO
 
 }
 
+
+LIGHT MODE NAVBAR TOGGLER
+
+
+.navbar-toggler{
+    border: none;
+    box-shadow: none !important;
+    padding: 0;
+}
+
+.navbar-toggler:focus{
+    box-shadow: none;
+}
+
+body.light-mode .navbar-toggler-icon{
+    filter: brightness(0);
+}
+
+/* Menu Icon */
+
+.menu-icon{
+    color:#ffffff;
+    transition:.3s;
+    font-size: 38px;
+}
+
+body.light-mode .menu-icon{
+    color:#111827;
+}
+
+/* LIGHT MODE CONTACT FORM */
+
+body.light-mode .contact-form .form-control{
+
+    background:#ffffff;
+    color:#111827 !important;
+    border:1px solid #D1D5DB;
+
+}
+
+body.light-mode .contact-form .form-control::placeholder{
+
+    color:#6B7280 !important;
+
+}
+
+body.light-mode .contact-form .form-control:focus{
+
+    background:#ffffff;
+    color:#111827 !important;
+
+}
+
+/* ===========================
+   CONTACT FORM INPUTS
+=========================== */
+
+#contact-form .form-control{
+    background: #1e293b;
+    color: #ffffff;
+    border: 1px solid #334155;
+    padding: 14px 16px;
+    border-radius: 10px;
+    transition: all .3s ease;
+}
+
+#contact-form .form-control::placeholder{
+    color: #94a3b8;
+}
+
+#contact-form .form-control:focus{
+    background: #1e293b;
+    color: #ffffff;
+    border-color: #0d6efd;
+    box-shadow: 0 0 10px rgba(13,110,253,.3);
+}
+
+/* Light Mode */
+
+body.light-mode #contact-form .form-control{
+    background: #f3f4f6;
+    color: #111827;
+    border: 1px solid #d1d5db;
+}
+
+body.light-mode #contact-form .form-control::placeholder{
+    color: #6b7280;
+}
+
+body.light-mode #contact-form .form-control:focus{
+    background: #ffffff;
+    color: #111827;
+    border-color: #0d6efd;
+    box-shadow: 0 0 10px rgba(13,110,253,.25);
+}

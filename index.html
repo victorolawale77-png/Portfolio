@@ -28,10 +28,7 @@
     <link rel="stylesheet"
           href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
-    <!-- AOS -->
-
-    <!-- <link rel="stylesheet"
-          href="https://unpkg.com/aos@2.3.4/dist/aos.css"> -->
+  
 
     <!-- CSS -->
 
@@ -61,19 +58,18 @@
     </a>
 
     <!-- Mobile Toggle Button -->
-    <button
-        class="navbar-toggler"
-        type="button"
-        data-bs-toggle="collapse"
-        data-bs-target="#navbarNav"
-        aria-controls="navbarNav"
-        aria-expanded="false"
-        aria-label="Toggle navigation">
+   <button
+    class="navbar-toggler"
+    type="button"
+    data-bs-toggle="collapse"
+    data-bs-target="#navbarNav"
+    aria-controls="navbarNav"
+    aria-expanded="false"
+    aria-label="Toggle navigation">
 
-        <i class="bi bi-list text-white fs-1"></i>
+<i class="bi bi-list menu-icon"></i>
 
-    </button>
-
+</button>
     <!-- Navbar Links -->
     <div class="collapse navbar-collapse" id="navbarNav">
 
@@ -117,11 +113,17 @@
 
   </ul>
 
-  <a href="#contact" class="btn hire-btn ms-lg-4">
-      Hire Me
-  </a>  <button id="themeToggle" class="theme-toggle">
-    <i class="bi bi-moon-fill"></i>
-</button>
+ <div class="d-flex align-items-center gap-2 ms-lg-4">
+
+    <a href="#contact" class="btn hire-btn">
+        Hire Me
+    </a>
+
+    <button id="themeToggle" class="theme-toggle">
+        <i class="bi bi-moon-fill"></i>
+    </button>
+
+</div>
 
     </div>
 
@@ -1106,7 +1108,7 @@ I'd love to hear from you.
 <div class="col-lg-7">
 
 <form id="contact-form"
-action=" https://formspree.io/f/mjgnpdlg"
+action="https://formspree.io/f/mjgnpdlg"
 method="POST">
 
     <div class="mb-3">
@@ -1229,71 +1231,45 @@ All Rights Reserved.
 </footer>
 
 
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
-<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-
-<script>
-AOS.init();
-</script>
-
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
-<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-
-<script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js"></script>
-
+<!-- Back To Top -->
 <a href="#" class="back-to-top">
     <i class="bi bi-arrow-up"></i>
 </a>
-<!-- BACK TO TOP -->
-<!-- <a href="#home" class="back-to-top">
-    <i class="bi bi-chevron-up"></i>
-</a> -->
+
 <!-- Cursor Glow -->
 <div class="cursor-glow"></div>
 
 <!-- Preloader -->
-<!-- <div id="preloader">
-    <div class="loader">
-        <span>V</span>
-    </div>
-</div> -->
 <div id="preloader"></div>
 
-<!-- Bootstrap JS -->
+<!-- Bootstrap -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 <!-- AOS -->
 <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
 
-<!-- Typed.js -->
+<!-- Typed JS -->
 <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js"></script>
 
-<!-- Your JS -->
+<!-- Your JavaScript -->
 <script src="script.js"></script>
 
 <script>
 AOS.init();
 
-new Typed("#typing", {
-    strings: [
+new Typed("#typing",{
+    strings:[
         "Full Stack Developer",
         "Frontend Developer",
-        "PHP Developer",
-        "JavaScript Developer"
+        "Backend Developer",
+        "JavaScript Developer",
+        "PHP Developer"
     ],
-    typeSpeed: 80,
-    backSpeed: 50,
-    loop: true
+    typeSpeed:80,
+    backSpeed:50,
+    loop:true
 });
 </script>
-
-
-
-
 
 </body>
 </html>

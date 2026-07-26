@@ -104,29 +104,28 @@ if (year) {
 }
 
 
+// CLOSE MOBILE MENU AFTER CLICKING A LINK
+const navbarCollapse = document.getElementById("navbarNav");
+const mobileLinks = document.querySelectorAll("#navbarNav .nav-link");
 
-// CLOSE MOBILE MENU
-const mobileLinks = document.querySelectorAll(".navbar-nav .nav-link");
-const navCollapse = document.getElementById("navbarNav");
-
-if (mobileLinks.length && navCollapse) {
-
-    mobileLinks.forEach(link => {
+mobileLinks.forEach(link => {
 
     link.addEventListener("click", () => {
 
         if (window.innerWidth < 992) {
 
-            const bsCollapse = bootstrap.Collapse.getOrCreateInstance(navCollapse);
-            bsCollapse.hide();
+            const bsCollapse =
+                bootstrap.Collapse.getInstance(navbarCollapse);
+
+            if (bsCollapse) {
+                bsCollapse.hide();
+            }
 
         }
 
     });
 
-    });
-
-}
+});
 
 // THEME TOGGLE
 
@@ -239,3 +238,4 @@ btnText.textContent="Send Message";
 submitBtn.disabled=false;
 
 });
+
